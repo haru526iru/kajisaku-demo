@@ -1,2 +1,2 @@
-# kajisaku-demo
-Webサイト制作のサンプル
+# my-fiist-website
+初めてのホームページ作成
