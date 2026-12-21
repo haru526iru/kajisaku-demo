@@ -59,7 +59,7 @@ nav a:hover {
     padding: 140px 20px 80px;
    background:
     linear-gradient(rgba(10, 30, 50, 0.55), rgba(10, 30, 50, 0.55)),
-    url("images/factory.png") center/cover no-repeat;
+    url("factory.png") center/cover no-repeat;
     color: #ffffff;
     display: flex;
     flex-direction: column;
